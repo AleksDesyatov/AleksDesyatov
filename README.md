@@ -56,7 +56,7 @@
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
-Базовое знакомство с Kafka. Использование Claude для задач тестирования: генерация тест-кейсов, разбор багов, составление SQL-запросов.
+Базовое знакомство с Kafka. Использование Claude для разных задач тестирования.
 
 ---
 

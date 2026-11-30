@@ -15,7 +15,7 @@
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 
 
-## 📁 Структура репозитория
+## 📁 Структура коллекции
 
 ```
 ├── register/           

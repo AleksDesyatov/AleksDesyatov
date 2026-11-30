@@ -1,7 +1,7 @@
-# Привет! 👋 Я Алексей QA-инженер (Junior)
+# Привет! 👋 Я Алексей QA-инженер 
 
+3 года я работал менеджером по работе с персоналом: подбирал людей, выстраивал коммуникацию в командах и работал с большим объёмом информации. Затем осознанно перешел в IT и сейчас развиваюсь в тестировании: изучаю теорию (принципы тестирования, SDLC/STLC), практикуюсь и собираю портфолио на GitHub.
 Прошёл курс по тестированию ПО: от тестовой документации и тестирования веб- и мобильных приложений до работы с базами данных и API.
-Ищу первую позицию QA или стажировку, формат: **удалённая работа**.
 
 ---
 
@@ -84,15 +84,15 @@
 
 | Проект | Что внутри |
 |--------|-----------|
-| [Тестовая документация](https://github.com/USERNAME/test-documentation) | Чек-листы, тест-кейсы, баг-репорты |
-| [API-тестирование](https://github.com/USERNAME/api-testing-postman) | Коллекции Postman и проекты SoapUI |
-| [Тестирование мобильного приложения](https://github.com/USERNAME/mobile-testing) | Тест-кейсы, баги, анализ трафика |
-| [SQL-проверки данных](https://github.com/USERNAME/sql-data-checks) | Запросы для MySQL и MongoDB |
+| [Тестовая документация](https://github.com/AleksDesyatov/AleksDesyatov/blob/main/test-documentation1.md) | Чек-листы, тест-кейсы, баг-репорты |
+| [API-тестирование](https://github.com/AleksDesyatov/AleksDesyatov/blob/main/api-testing/api-testing-README.md) | Коллекции Postman и проекты SoapUI |
+| [Тестирование мобильного приложения](https://github.com/AleksDesyatov/AleksDesyatov/blob/main/Testmobapp) | Тест-кейсы, баги, анализ трафика |
+| [SQL-проверки данных](https://github.com/AleksDesyatov/AleksDesyatov/blob/main/SQL%20Point) | Запросы для MySQL и DBeaver |
 
 ---
 
 ## 📫 Контакты
 
-- Telegram: [@ВАШ_НИК](https://t.me/ВАШ_НИК)
-- Email: ваша@почта
-- LinkedIn: [ссылка на профиль](https://www.linkedin.com/in/ВАШ_ПРОФИЛЬ)
+- Telegram: https://t.me/yogur1en
+- Email: yogurtdes@proton.me 
+- LinkedIn: https://www.linkedin.com/in/desyatov-alex/

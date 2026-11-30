@@ -86,7 +86,7 @@
 |--------|-----------|
 | [Тестовая документация](https://github.com/AleksDesyatov/AleksDesyatov/blob/main/test-documentation1.md) | Чек-листы, тест-кейсы, баг-репорты |
 | [API-тестирование](https://github.com/AleksDesyatov/AleksDesyatov/blob/main/api-testing/api-testing-README.md) | Коллекции Postman и проекты SoapUI |
-| [Тестирование мобильного приложения](https://github.com/AleksDesyatov/AleksDesyatov/blob/main/Testmobapp) | Тест-кейсы, баги, анализ трафика |
+| [Тестирование мобильного приложения](https://github.com/AleksDesyatov/AleksDesyatov/blob/main/Testmobapp.md) | Тест-кейсы, баги, анализ трафика |
 | [SQL-проверки данных](https://github.com/AleksDesyatov/AleksDesyatov/blob/main/SQL%20Point) | Запросы для MySQL и DBeaver |
 
 ---

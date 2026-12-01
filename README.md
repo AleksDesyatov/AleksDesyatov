@@ -3,6 +3,15 @@
 3 года я работал менеджером по работе с персоналом: подбирал людей, выстраивал коммуникацию в командах и работал с большим объёмом информации. Затем осознанно перешел в IT и сейчас развиваюсь в тестировании: изучаю теорию (принципы тестирования, SDLC/STLC), практикуюсь и собираю портфолио на GitHub.
 Прошёл курс по тестированию ПО: от тестовой документации и тестирования веб- и мобильных приложений до работы с базами данных и API.
 
+## 💡 Резюме 
+https://drive.google.com/file/d/1wFk5T7VH0fUQ96mdPkrg4YlGLq7PIy1M/view?usp=sharing
+
+## 📫 Контакты
+
+- Telegram: https://t.me/yogur1en
+- Email: yogurtdes@proton.me 
+- LinkedIn: https://www.linkedin.com/in/desyatov-alex/
+
 ---
 
 ## 🧪 Чему научился
@@ -91,8 +100,4 @@
 
 ---
 
-## 📫 Контакты
 
-- Telegram: https://t.me/yogur1en
-- Email: yogurtdes@proton.me 
-- LinkedIn: https://www.linkedin.com/in/desyatov-alex/
